@@ -1,16 +1,17 @@
 # Jordan Places GUI
 
-تطبيق واجهة مستخدم رسومية (GUI) بسيط مبني بلغة بايثون، مخصص لعرض معلومات عن الأماكن والمواقع في الأردن.
+A simple Graphical User Interface (GUI) application built with Python, designed to display information about various locations and landmarks in Jordan.
 
-## التقنيات المستخدمة (Technologies Used)
-* **اللغة:** Python 3
-* **المكتبات:** Tkinter (لبناء الواجهة الرسومية)
+## Technologies Used
+* **Language:** Python 3
+* **Libraries:** Tkinter (for the GUI framework)
 
-## طريقة التشغيل (How to Run)
-لتشغيل هذا المشروع على جهازك، اتبع الخطوات التالية:
-1. تأكد من تثبيت بيئة Python على جهازك.
-2. قم بتحميل أو استنساخ (Clone) هذا المستودع.
-3. افتح موجه الأوامر (Terminal) داخل مجلد المشروع ونفذ الأمر التالي:
+## How to Run
+To run this project locally, follow these steps:
+
+1. Ensure you have Python installed on your system.
+2. Clone this repository to your local machine.
+3. Open your terminal, navigate to the project directory, and execute the following command:
 
 ```bash
 python main.py
